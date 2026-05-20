@@ -1,4 +1,4 @@
-# StudentBridge v2.0 — Clean Submission Version
+# StudentBridge
 
 A full-stack graduation project: a career platform connecting university students with companies.
 
